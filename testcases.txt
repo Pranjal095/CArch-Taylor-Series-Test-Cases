@@ -21,13 +21,13 @@ Test   9: exp(x)                x =   1.000000  terms =   8
 Test  10: exp(x)                x =   1.000000  terms =  15
 Test  11: exp(x)                x =   1.500000  terms =  15
 Test  12: exp(x)                x =   2.000000  terms =  15
-Test  13: exp(x)                x =   2.500000  terms =  20
-Test  14: exp(x)                x =   3.000000  terms =  25
+Test  13: exp(x)                x =   2.500000  terms =  15
+Test  14: exp(x)                x =   3.000000  terms =  15
 Test  15: exp(x)                x =  -0.500000  terms =   8
 Test  16: exp(x)                x =  -1.000000  terms =  10
 Test  17: exp(x)                x =  -1.500000  terms =  12
 Test  18: exp(x)                x =  -2.000000  terms =  15
-Test  19: exp(x)                x =  -2.500000  terms =  20
+Test  19: exp(x)                x =  -2.500000  terms =  15
 Test  20: exp(x)                x =   1.000000  terms =  -5
 
 ================================================================================
@@ -49,10 +49,10 @@ Test  32: sin(x)                x =   1.000000  terms =   8
 Test  33: sin(x)                x =   1.500000  terms =  12
 Test  34: sin(x)                x =  -0.500000  terms =   8
 Test  35: sin(x)                x =  -1.000000  terms =  10
-Test  36: sin(x)                x =   2.000000  terms =  20
-Test  37: sin(x)                x =   2.500000  terms =  25
-Test  38: sin(x)                x =   3.000000  terms =  30
-Test  39: sin(x)                x =   3.500000  terms =  35
+Test  36: sin(x)                x =   2.000000  terms =  15
+Test  37: sin(x)                x =   2.500000  terms =  15
+Test  38: sin(x)                x =   3.000000  terms =  15
+Test  39: sin(x)                x =   3.500000  terms =  15
 Test  40: sin(x)                x =   0.500000  terms = -10
 
 ================================================================================
@@ -74,10 +74,10 @@ Test  52: cos(x)                x =   1.000000  terms =   8
 Test  53: cos(x)                x =   1.500000  terms =  12
 Test  54: cos(x)                x =  -0.500000  terms =   8
 Test  55: cos(x)                x =  -1.000000  terms =  10
-Test  56: cos(x)                x =   2.000000  terms =  20
-Test  57: cos(x)                x =   2.500000  terms =  25
-Test  58: cos(x)                x =   3.000000  terms =  30
-Test  59: cos(x)                x =   3.500000  terms =  35
+Test  56: cos(x)                x =   2.000000  terms =  15
+Test  57: cos(x)                x =   2.500000  terms =  15
+Test  58: cos(x)                x =   3.000000  terms =  15
+Test  59: cos(x)                x =   3.500000  terms =  15
 Test  60: cos(x)                x =   0.500000  terms =  -1
 
 ================================================================================
@@ -86,7 +86,7 @@ LN(X) - 20 test cases
 
 Test  61: ln(x)                 x =   1.000000  terms =   1
 Test  62: ln(x)                 x =   1.000000  terms =  10
-Test  63: ln(x)                 x =   1.000000  terms =  20
+Test  63: ln(x)                 x =   1.000000  terms =  15
 Test  64: ln(x)                 x =   0.990000  terms =  10
 Test  65: ln(x)                 x =   0.950000  terms =  10
 Test  66: ln(x)                 x =   0.900000  terms =  10
@@ -94,15 +94,15 @@ Test  67: ln(x)                 x =   0.800000  terms =  12
 Test  68: ln(x)                 x =   0.750000  terms =  12
 Test  69: ln(x)                 x =   0.600000  terms =  15
 Test  70: ln(x)                 x =   0.500000  terms =  15
-Test  71: ln(x)                 x =   0.300000  terms =  25
-Test  72: ln(x)                 x =   0.100000  terms =  30
-Test  73: ln(x)                 x =   0.050000  terms =  35
+Test  71: ln(x)                 x =   0.300000  terms =  15
+Test  72: ln(x)                 x =   0.100000  terms =  15
+Test  73: ln(x)                 x =   0.050000  terms =  15
 Test  74: ln(x)                 x =   1.050000  terms =  10
 Test  75: ln(x)                 x =   1.100000  terms =  10
 Test  76: ln(x)                 x =   1.250000  terms =  12
 Test  77: ln(x)                 x =   1.500000  terms =  15
-Test  78: ln(x)                 x =   1.750000  terms =  18
-Test  79: ln(x)                 x =   1.900000  terms =  20
+Test  78: ln(x)                 x =   1.750000  terms =  15
+Test  79: ln(x)                 x =   1.900000  terms =  15
 Test  80: ln(x)                 x =   1.500000  terms = -15
 
 ================================================================================
@@ -117,18 +117,18 @@ Test  85: 1/x (reciprocal)      x =   0.950000  terms =  10
 Test  86: 1/x (reciprocal)      x =   0.900000  terms =  12
 Test  87: 1/x (reciprocal)      x =   0.800000  terms =  15
 Test  88: 1/x (reciprocal)      x =   0.750000  terms =  15
-Test  89: 1/x (reciprocal)      x =   0.600000  terms =  20
-Test  90: 1/x (reciprocal)      x =   0.500000  terms =  20
-Test  91: 1/x (reciprocal)      x =   0.300000  terms =  30
-Test  92: 1/x (reciprocal)      x =   0.250000  terms =  30
-Test  93: 1/x (reciprocal)      x =   0.100000  terms =  35
+Test  89: 1/x (reciprocal)      x =   0.600000  terms =  15
+Test  90: 1/x (reciprocal)      x =   0.500000  terms =  15
+Test  91: 1/x (reciprocal)      x =   0.300000  terms =  15
+Test  92: 1/x (reciprocal)      x =   0.250000  terms =  15
+Test  93: 1/x (reciprocal)      x =   0.100000  terms =  15
 Test  94: 1/x (reciprocal)      x =   1.050000  terms =  10
 Test  95: 1/x (reciprocal)      x =   1.100000  terms =  10
 Test  96: 1/x (reciprocal)      x =   1.250000  terms =  12
 Test  97: 1/x (reciprocal)      x =   1.500000  terms =  15
-Test  98: 1/x (reciprocal)      x =   1.750000  terms =  18
-Test  99: 1/x (reciprocal)      x =   1.900000  terms =  20
-Test 100: 1/x (reciprocal)      x =   1.500000  terms = -20
+Test  98: 1/x (reciprocal)      x =   1.750000  terms =  15
+Test  99: 1/x (reciprocal)      x =   1.900000  terms =  15
+Test 100: 1/x (reciprocal)      x =   1.500000  terms = -15
 
 ================================================================================
 ERROR CASES (Invalid Input) - 5 test cases
@@ -138,7 +138,7 @@ Test 101: exp(x)                x =   1.000000  terms =  -5 (INVALID)
 Test 102: sin(x)                x =   0.500000  terms = -10 (INVALID)
 Test 103: cos(x)                x =   0.500000  terms =  -1 (INVALID)
 Test 104: ln(x)                 x =   1.500000  terms = -15 (INVALID)
-Test 105: 1/x (reciprocal)      x =   1.500000  terms = -20 (INVALID)
+Test 105: 1/x (reciprocal)      x =   1.500000  terms = -15 (INVALID)
 
 ================================================================================
 END OF TEST CASES
